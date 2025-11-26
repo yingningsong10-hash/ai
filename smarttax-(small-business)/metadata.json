@@ -1,0 +1,8 @@
+{
+  "name": "SmartTax (Small Business)",
+  "description": "A smart bookkeeping and tax estimation tool designed for small-scale taxpayers, featuring AI-powered transaction entry, receipt analysis, and instant VAT estimation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
